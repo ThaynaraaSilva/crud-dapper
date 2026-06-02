@@ -73,7 +73,7 @@ namespace Crud.Controllers
                 string selecaoQuery = "SELECT * FROM pessoas WHERE pessoaid = @pessoaid";
                 con = new NpgsqlConnection(ConnectionString);
                 con.Open();
-                Pessoas pessoas = con.Query<Pessoas>(selecaoQuery, new { pessoaid }).FirstOrDefault(); 
+                Pessoas pessoas = con.Query<Pessoas>(selecaoQuery, new { pessoaid }).FirstOrDefault();
                 con.Close();
                 return View(pessoas);
             }
